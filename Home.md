@@ -1,0 +1,9 @@
+- Automatic Speech Recognition
+  - [document](https://github.com/doubleZ0108/HCI/tree/master/Lab%201%20-%20Automatic%20Speech%20Recognition)
+  - [report](https://github.com/doubleZ0108/HCI/blob/master/Lab%201%20-%20Automatic%20Speech%20Recognition/report.md)
+- Information Retrieval(Image similarity search using deep learning)
+  - [document](https://github.com/doubleZ0108/HCI/tree/master/Lab%202%20-%20Information%20Retrieval)
+  - [report](https://github.com/doubleZ0108/HCI/blob/master/Lab%202%20-%20Information%20Retrieval/doc/report.pdf)
+- Data Visualization
+  - [document](https://github.com/doubleZ0108/HCI/tree/master/Lab%203%20-%20Data%20Visualization)
+  - [report](https://github.com/doubleZ0108/HCI/blob/master/Lab%203%20-%20Data%20Visualization/report.pdf)
